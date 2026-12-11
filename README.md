@@ -11,6 +11,8 @@ see whether it could be done, and for a dumb/funny YouTube video.
 - `src/` — the model exporter and a small C reference inference loop.
 - `build/` — exported model/tokenizer assets and experimental WASM/Emscripten
   builds from the earlier approach.
+- `dist/llm.gaiamobile.org.zip` — ready-to-install packaged app.
+- `scripts/package_app.py` — rebuilds that zip from `app/`.
 
 ## The model and its limits
 
@@ -33,6 +35,12 @@ checking.
 
 Controls: `1`–`4` choose a prompt directly; Enter generates. The model runs
 fully on the phone; no cloud call.
+
+## Installing
+
+See [INSTALL.md](INSTALL.md) for the manual ADB install used on a jailbroken
+KaiOS 2.5 phone (this one was jailbroken with Gerda). It is not a normal
+store install, and a stock phone may not be able to run it.
 
 ## How it got here
 
