@@ -27,6 +27,10 @@ KaiOS 2.5 does not give a reliable WebAssembly/asm.js path, so the app uses
 plain JavaScript instead of an Emscripten build. The app was sideloaded as a
 packaged KaiOS app and launched on the device.
 
+This particular phone was jailbroken with Gerda. I don't know whether a stock
+8110 4G would run it — it might — but I have no particular interest in
+checking.
+
 Controls: `1`–`4` choose a prompt directly; Enter generates. The model runs
 fully on the phone; no cloud call.
 
@@ -43,4 +47,5 @@ fully on the phone; no cloud call.
 
 The phone was connected over ADB with root access for the sideload. This
 project is what Hermes Agent came up with when asked whether an LLM could run
-on the newer iteration of the Nokia banana phone.
+on the newer iteration of the Nokia banana phone. It was a test project that
+nobody is likely to use; the repo is mainly archival.
