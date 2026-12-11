@@ -1,0 +1,131 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=240, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Tiny Stories</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 240px;
+    height: 320px;
+    overflow: hidden;
+    background: #000;
+    color: #e6e6e6;
+    font-family: monospace;
+    -webkit-text-size-adjust: none;
+  }
+  #app {
+    box-sizing: border-box;
+    width: 240px;
+    height: 320px;
+    padding: 6px;
+    display: flex;
+    flex-direction: column;
+  }
+  #header {
+    height: 40px;
+    flex: 0 0 40px;
+    border-bottom: 1px solid #242424;
+    padding-bottom: 4px;
+  }
+  #header .title {
+    font-size: 12px;
+    line-height: 1.1;
+    color: #7fe07f;
+    font-weight: bold;
+  }
+  #header .sub {
+    font-size: 7px;
+    line-height: 1.2;
+    color: #888;
+    margin-top: 2px;
+  }
+  #prompts {
+    height: 82px;
+    flex: 0 0 82px;
+    margin: 5px 0 4px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-content: space-between;
+  }
+  .btn {
+    box-sizing: border-box;
+    width: 108px;
+    height: 36px;
+    margin: 0;
+    padding: 4px 5px;
+    border: 1px solid #3a3a3a;
+    border-radius: 0;
+    background: #141414;
+    color: #d8d8d8;
+    font-family: monospace;
+    font-size: 8px;
+    line-height: 1.15;
+    text-align: left;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+  .btn.sel {
+    border-color: #7fe07f;
+    background: #1b281b;
+    color: #ffffff;
+  }
+  .btn .num {
+    color: #7fe07f;
+  }
+  #output-wrap {
+    flex: 1 1 auto;
+    min-height: 0;
+    border: 1px solid #2a2a2a;
+    background: #080808;
+    padding: 4px;
+    overflow: hidden;
+  }
+  #output {
+    font-size: 8px;
+    line-height: 1.25;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    color: #d8d8d8;
+  }
+  #status {
+    flex: 0 0 14px;
+    height: 14px;
+    margin-top: 3px;
+    font-size: 7px;
+    line-height: 14px;
+    color: #888;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="header">
+    <div class="title">TINY STORIES</div>
+    <div class="sub">TinyStories-1M &middot; int8 &middot; Nokia 8110</div>
+  </div>
+
+  <div id="prompts">
+    <button class="btn sel" type="button" data-i="0"><span class="num">1</span> A little girl</button>
+    <button class="btn" type="button" data-i="1"><span class="num">2</span> One day</button>
+    <button class="btn" type="button" data-i="2"><span class="num">3</span> A boy found</button>
+    <button class="btn" type="button" data-i="3"><span class="num">4</span> Went shopping</button>
+  </div>
+
+  <div id="output-wrap">
+    <div id="output">Ready. Press 1-4 or Enter.</div>
+  </div>
+  <div id="status">loading model...</div>
+</div>
+
+<script src="js/tokenizer.js"></script>
+<script src="js/engine.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

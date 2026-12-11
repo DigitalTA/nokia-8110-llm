@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "name": "Tiny Stories",
+  "description": "A tiny TinyStories language model running on a Nokia 8110 4G.",
+  "launch_path": "index.html",
+  "type": "web",
+  "orientation": "portrait",
+  "icons": {
+    "128": "/icon.png"
+  },
+  "permissions": {}
+}
